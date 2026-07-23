@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz pytań</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Zadaj pytanie</h1>
+
+        <form>
+            <label for="question">Treść pytania:</label>
+
+            <textarea
+                id="question"
+                name="question"
+                placeholder="Wpisz swoje pytanie..."
+            ></textarea>
+
+            <button type="submit">Wyślij</button>
+        </form>
+
+        <div class="response">
+            <strong>Odpowiedź:</strong>
+            <p></p>
+        </div>
+    </div>
+
+</body>
+</html>
